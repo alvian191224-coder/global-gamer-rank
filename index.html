@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GLOBAL GAMER RANK — Discover. Analyze. Rank. Gaming Creators Worldwide.</title>
+<meta name="description" content="Database, search and ranking platform for gaming YouTubers and streamers worldwide.">
+<meta name="theme-color" content="#070b1a">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#/" aria-label="GLOBAL GAMER RANK home">
+      <img src="/logo.svg" alt="" width="34" height="34">
+      <span class="logo-t"><b>GLOBAL</b> GAMER RANK</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#/" data-r="home"><span data-i="nav.home">Home</span></a>
+      <a href="#/rankings" data-r="rankings"><span data-i="nav.rankings">Rankings</span></a>
+      <a href="#/countries" data-r="countries"><span data-i="nav.countries">Countries</span></a>
+      <a href="#/discover" data-r="discover"><span data-i="nav.discover">Discover</span></a>
+      <a href="#/compare" data-r="compare"><span data-i="nav.compare">Compare</span><span class="pill" id="cmpCount" hidden>0</span></a>
+    </nav>
+    <div class="hdr-act">
+      <button class="icon-btn" id="btnSearch" aria-label="Search" data-ia="aria.search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <button class="icon-btn" id="btnSettings" aria-label="Settings" data-ia="aria.settings">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <button class="icon-btn prof" id="btnProfile" aria-label="Profile" data-ia="aria.profile">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="app" class="wrap" tabindex="-1" aria-live="polite"></main>
+
+<footer class="ftr wrap" id="footer"></footer>
+
+<nav class="tabbar" id="tabbar" aria-label="Mobile">
+  <a href="#/" data-r="home"><svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8v10H3z"/></svg><span data-i="nav.home">Home</span></a>
+  <a href="#/rankings" data-r="rankings"><svg viewBox="0 0 24 24"><path d="M8 21V10M16 21V4M12 21v-7M3 21h18"/></svg><span data-i="nav.rankings">Rankings</span></a>
+  <button id="tabSearch" class="tab-search" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+  <a href="#/countries" data-r="countries"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span data-i="nav.countries">Countries</span></a>
+  <a href="#/discover" data-r="discover"><svg viewBox="0 0 24 24"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg><span data-i="nav.discover">Discover</span></a>
+</nav>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="settings" hidden role="dialog" aria-modal="true" aria-labelledby="setTitle">
+  <div class="drawer-h"><h2 id="setTitle" data-i="set.title">Settings</h2><button class="icon-btn" id="setClose" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="set-group"><h3 data-i="set.theme">Appearance</h3>
+    <div class="seg" data-set="theme"><button data-v="dark" data-i="set.dark">Dark Mode</button><button data-v="light" data-i="set.light">Light Mode</button></div></div>
+  <div class="set-group"><h3 data-i="set.lang">Language</h3>
+    <div class="seg" data-set="lang"><button data-v="en">English</button><button data-v="id">Bahasa Indonesia</button></div>
+    <p class="muted sm" data-i="set.langnote">Interface language. Editorial analyses are written in Indonesian.</p></div>
+  <div class="set-group"><h3 data-i="set.view">List view</h3>
+    <div class="seg" data-set="view"><button data-v="list" data-i="set.list">List</button><button data-v="grid" data-i="set.grid">Grid</button></div></div>
+  <div class="set-group"><h3 data-i="set.rank">Ranking display</h3>
+    <div class="seg" data-set="density"><button data-v="compact" data-i="set.compact">Compact</button><button data-v="detailed" data-i="set.detailed">Detailed</button></div></div>
+</aside>
+
+<div class="search-pop" id="searchPop" hidden>
+  <div class="wrap">
+    <form class="search big" id="popForm" role="search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="popInput" type="search" autocomplete="off" data-ip="search.ph" placeholder="Search YouTubers, Streamers, or Gaming Channels Worldwide...">
+    </form>
+    <div class="sugg" id="popSugg"></div>
+  </div>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "global-gamer-rank",
+  "version": "1.0.0",
+  "description": "GLOBAL GAMER RANK - Discover. Analyze. Rank. Gaming Creators Worldwide.",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings server/index.js",
+    "sync": "node --no-warnings server/cli.js sync",
+    "discover": "node --no-warnings server/cli.js discover",
+    "add": "node --no-warnings server/cli.js add",
+    "test": "node --no-warnings test/test.js"
+  }
+}
